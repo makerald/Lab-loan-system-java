@@ -1,0 +1,11 @@
+R;REC_01;Bascula;Medicion;4;Nuevo
+R;REC_02;Microscopio;Herramientas;3;Usado
+R;REC_03;Batas;Sin categoria;9;Nuevo
+R;REC_04;Multimetro;Medicion;4;Nuevo
+U;Estudiante;USR_01;Carlos Aldrete;Carlos2323@example.com;3312345678
+U;Docente;USR_02;Luis Sanchez;luisSanch@example.com;3387654321
+U;Asistente;USR_03;Rogelio Martinez;R0g3rM@example.com;3311122233
+U;Estudiante;USR_04;Ana Gomez;AnaG@example.com;3398675423
+P;PRE_1;USR_04;REC_04;26/11/2026;27/11/2026;false
+P;PRE_2;USR_01;REC_01;27/11/2026;Pendiente;true
+P;PRE_3;USR_01;REC_03;27/11/2026;Pendiente;true
